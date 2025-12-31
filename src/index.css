@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+.app {
+  @apply bg-blue-100 min-h-screen flex flex-col items-center justify-center;
+
+  .forecast {
+    @apply max-w-[450px] bg-black/60 text-white p-6 shadow-lg border rounded-lg w-full;
+    
+    .weather-loading {
+      @apply text-center mt-4;
+    }
+    .weather-error {
+      @apply text-red-500 text-center mt-4;
+    }
+    .main-title {
+      @apply text-3xl font-bold text-center;
+    }
+    
+    .weather-form {
+      @apply flex gap-2;
+    }
+
+    .weather-form input {
+      @apply p-2 border border-gray-300 rounded-lg outline-none flex-1;
+    }
+
+    .search {
+      @apply bg-blue-500 text-white p-2 rounded-lg hover:bg-blue-600;
+    }
+  }
+
+  .weather-card {
+    @apply mt-6;
+  }
+
+  .weather-name {
+    @apply text-2xl font-semibold text-center;
+  }
+
+  .weather-condition {
+    @apply flex items-center justify-center mt-4;
+  }
+  .weather-icon {
+    @apply w-16 h-16;
+  }
+  .temp {
+    @apply text-4xl font-bold;
+  }
+  .desc {
+    @apply text-center text-black capitalize;
+  }
+
+  .weather-data {
+    @apply grid grid-cols-2 gap-4 mt-6;
+
+    .atmosphere {
+      @apply text-center;
+    }
+
+    .weather-elements {
+      @apply text-black font-bold text-base leading-[26px];
+    }
+
+    .weather-attributes {
+      @apply font-normal text-black text-sm leading-[18px];
+    }
+  }
+}
